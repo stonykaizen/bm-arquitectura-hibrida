@@ -226,7 +226,7 @@ const App: React.FC = () => {
           <LayoutDashboard className="text-cyan-500" size={24} />
           AUDITORÍA FINAL: RESULTADOS DE TEXTO
         </h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
           <ComparisonCard 
             title="P1: El Principito (672 p.)"
             baselineResult="Fallo. Respuesta: 'No se menciona su nombre en el texto'."
@@ -235,11 +235,32 @@ const App: React.FC = () => {
             detailValue="72.96s vs 16.25s"
           />
           <ComparisonCard 
+            title="P2: El Hidalgo (1.8k p.)"
+            baselineResult="Fallo. Mezcla de nombres con otros personajes secundarios."
+            patentResult="Éxito. Identificación precisa del hidalgo millonario."
+            detailLabel="KV Cache"
+            detailValue="3088 vs 379"
+          />
+          <ComparisonCard 
+            title="P3: Auditoría (7.8k p.)"
+            baselineResult="Error. Falla en el cálculo de ganancias acumuladas."
+            patentResult="Éxito. Extracción exacta de cifras financieras 2019-24."
+            detailLabel="Tokens/s"
+            detailValue="0.1 vs 8.2"
+          />
+          <ComparisonCard 
+            title="P4: Estructura (8.3k p.)"
+            baselineResult="Fallo. 'No se localiza el capítulo sobre ausencia'."
+            patentResult="Éxito. Indexación perfecta del tema solicitado."
+            detailLabel="Energía (J)"
+            detailValue="247k vs 21k"
+          />
+          <ComparisonCard 
             title="P5: Inflación (17.6k p.)"
             baselineResult="Amnesia. Respuesta incompleta o genérica."
             patentResult="Éxito. Respuesta: '23 % anual'."
-            detailLabel="KV Cache tokens"
-            detailValue="3148 vs 364"
+            detailLabel="Latencia"
+            detailValue="320.73s vs 32.34s"
           />
           <ComparisonCard 
             title="P6: Don Quijote (82.7k p.)"
